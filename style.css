@@ -1,0 +1,1319 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #00000030;
+    animation: appear 1.5s ease;
+}
+
+h1 {
+    color: #ff4f81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+h3 {
+    color: #ff4f81;
+    margin-top: 25px;
+}
+
+.balloons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.balloons span {
+    font-size: 45px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.balloons span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.balloons span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.footer {
+    margin-top: 20px;
+    color: white;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #00000030;
+    animation: appear 1.5s ease;
+}
+
+h1 {
+    color: #ff4f81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+h3 {
+    color: #ff4f81;
+    margin-top: 25px;
+}
+
+.balloons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.balloons span {
+    font-size: 45px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.balloons span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.balloons span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.footer {
+    margin-top: 20px;
+    color: white;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #00000030;
+    animation: appear 1.5s ease;
+}
+
+h1 {
+    color: #ff4f81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+}
+
+.cake {
+    font-size: 100px;
+    margin: 40px 0;
+    animation: bounce 1s infinite;
+}
+
+p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+h3 {
+    color: #ff4f81;
+    margin-top: 25px;
+}
+
+.balloons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.balloons span {
+    font-size: 45px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.balloons span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.balloons span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.footer {
+    margin-top: 20px;
+    color: white;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #00000030;
+    animation: appear 1.5s ease;
+}
+
+h1 {
+    color: #ff4f81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 100px 0;
+    animation: bounce 2s infinite;
+}
+
+p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+h3 {
+    color: #ff4f81;
+    margin-top: 25px;
+}
+
+.balloons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.balloons span {
+    font-size: 45px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.balloons span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.balloons span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.footer {
+    margin-top: 20px;
+    color: white;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #00000030;
+    animation: appear 1.5s ease;
+}
+
+h1 {
+    color: #ff4f81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+h3 {
+    color: #ff4f81;
+    margin-top: 25px;
+}
+
+.balloons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.balloons span {
+    font-size: 45px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.balloons span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.balloons span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.footer {
+    margin-top: 20px;
+    color: white;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #00000030;
+    animation: appear 1.5s ease;
+}
+
+h1 {
+    color: #ff4f81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+h3 {
+    color: #ff4f81;
+    margin-top: 25px;
+}
+
+.balloons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.balloons span {
+    font-size: 45px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.balloons span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.balloons span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.footer {
+    margin-top: 20px;
+    color: white;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #00000030;
+    animation: appear 1.5s ease;
+}
+
+h1 {
+    color: #ff4f81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+h3 {
+    color: #ff4f81;
+    margin-top: 25px;
+}
+
+.balloons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.balloons span {
+    font-size: 45px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.balloons span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.balloons span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.footer {
+    margin-top: 20px;
+    color: white;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #00000030;
+    animation: appear 1.5s ease;
+}
+
+h1 {
+    color: #ff4f81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+h3 {
+    color: #ff4f81;
+    margin-top: 25px;
+}
+
+.balloons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.balloons span {
+    font-size: 45px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.balloons span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.balloons span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.footer {
+    margin-top: 20px;
+    color: white;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #00000030;
+    animation: appear 1.5s ease;
+}
+
+h1 {
+    color: #ff4f81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+h3 {
+    color: #ff4f81;
+    margin-top: 25px;
+}
+
+.balloons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.balloons span {
+    font-size: 45px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.balloons span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.balloons span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.footer {
+    margin-top: 20px;
+    color: white;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #00000030;
+    animation: appear 1.5s ease;
+}
+
+h1 {
+    color: #ff4f81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+h3 {
+    color: #ff4f81;
+    margin-top: 25px;
+}
+
+.balloons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.balloons span {
+    font-size: 45px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.balloons span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.balloons span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.footer {
+    margin-top: 20px;
+    color: white;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #00000030;
+    animation: appear 1.5s ease;
+}
+
+h1 {
+    color: #ff4f81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+h3 {
+    color: #ff4f81;
+    margin-top: 25px;
+}
+
+.balloons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.balloons span {
+    font-size: 45px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.balloons span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.balloons span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.footer {
+    margin-top: 20px;
+    color: white;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #00000030;
+    animation: appear 1.5s ease;
+}
+
+h1 {
+    color: #ff4f81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+h3 {
+    color: #ff4f81;
+    margin-top: 25px;
+}
+
+.balloons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.balloons span {
+    font-size: 45px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.balloons span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.balloons span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.footer {
+    margin-top: 20px;
+    color: white;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: c
